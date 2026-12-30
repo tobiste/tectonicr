@@ -31,7 +31,8 @@ A list with class \code{"htest"} containing the following components:
 }
 \description{
 Performs Angular Randomisation Test for homogeneity on two samples of
-circular data after Ruxton et al. (2023). Test whether samples of directions share the mean direction
+circular data after Ali & Abushilah (2022) and Ruxton et al. (2023).
+Test whether samples of directions share the mean direction
 P-values are estimated using permutation.
 }
 \details{
@@ -72,6 +73,9 @@ sa.por <- PoR_shmax(san_andreas, PoR, "right")
 ar_test(sa.por$azi.PoR, rvm(100, 135, 10), axial = TRUE, alpha = 0.05)
 }
 \references{
+Ali, A. J., & Abushilah, S. F. (2022). \emph{Distribution-free two-sample homogeneity test for circular data based on geodesic distance.}
+International Journal of Nonlinear Analysis and Applications, 13(1), 2703–2711. \doi{10.22075/ijnaa.2022.5992}
+
 Ruxton, G.D., Malkemper, E.P. & Landler, L. Evaluating the power
 of a recent method for comparing two circular distributions: an alternative
 to the Watson U2 test. Sci Rep 13, 10007 (2023). https://doi.org/10.1038/s41598-023-36960-1

@@ -1821,7 +1821,8 @@ ar_test_statistic <- function(s1, s2) {
 #' Angular Randomisation Test of Homogeneity
 #'
 #' Performs Angular Randomisation Test for homogeneity on two samples of
-#' circular data after Ruxton et al. (2023). Test whether samples of directions share the mean direction
+#' circular data after Ali & Abushilah (2022) and Ruxton et al. (2023).
+#' Test whether samples of directions share the mean direction
 #' P-values are estimated using permutation.
 #'
 #' @inheritParams watson_two_test
@@ -1854,7 +1855,11 @@ ar_test_statistic <- function(s1, s2) {
 #' axially symmetric or symmetrically multimodal distributions.
 #'
 #'
-#' @references Ruxton, G.D., Malkemper, E.P. & Landler, L. Evaluating the power
+#' @references
+#' Ali, A. J., & Abushilah, S. F. (2022). *Distribution-free two-sample homogeneity test for circular data based on geodesic distance.*
+#'   International Journal of Nonlinear Analysis and Applications, 13(1), 2703–2711. \doi{10.22075/ijnaa.2022.5992}
+#'
+#' Ruxton, G.D., Malkemper, E.P. & Landler, L. Evaluating the power
 #' of a recent method for comparing two circular distributions: an alternative
 #' to the Watson U2 test. Sci Rep 13, 10007 (2023). https://doi.org/10.1038/s41598-023-36960-1
 #'
