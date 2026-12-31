@@ -1,5 +1,7 @@
 # tectonicr (development version)
 
+* Proper reference added to ART in `ar_test()`
+
 # tectonicr 0.4.10.9001 _2026-11-02_
 
 ## NEW implementations
