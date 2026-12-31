@@ -2,6 +2,9 @@
 
 ## tectonicr (development version)
 
+- Proper reference added to ART in
+  [`ar_test()`](https://tobiste.github.io/tectonicr/reference/ar_test.md)
+
 ## tectonicr 0.4.10.9001 *2026-11-02*
 
 ### NEW implementations
